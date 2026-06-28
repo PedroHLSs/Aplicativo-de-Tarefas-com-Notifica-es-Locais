@@ -105,7 +105,7 @@ Na primeira execução o app pede:
 Demonstração (até 5 min) mostrando o cadastro de tarefas, o funcionamento das
 notificações e a alternância entre os temas:
 
-👉 **[Link do vídeo no YouTube (não listado)](COLE_AQUI_O_LINK_DO_YOUTUBE)**
+👉 **[Link do vídeo no YouTube (não listado)]('(https://youtu.be/w6lI8rf57mQ))**
 
 ---
 
